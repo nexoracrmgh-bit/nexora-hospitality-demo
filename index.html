@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aster House Hotel — a premium boutique hotel website demonstration by Nexora Technologies.">
+<title>Aster House Hotel | A Nexora Hospitality Demo</title>
+<style>
+:root{--ink:#17251f;--muted:#69766e;--cream:#f5f2eb;--white:#fff;--gold:#b58b51;--line:#e5e0d6;--green:#233b31}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:absolute;z-index:5;top:0;left:0;right:0;color:white;border-bottom:1px solid #ffffff42}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Georgia,serif;font-size:24px;letter-spacing:2px}.brand small{display:block;font:9px Arial;letter-spacing:3px;margin-top:2px}.links{display:flex;gap:30px;font-size:13px}.links a:hover{color:#e7c99c}.nav-cta,.btn{display:inline-block;background:var(--gold);color:#fff;padding:13px 21px;font-size:12px;letter-spacing:1px;text-transform:uppercase;border:0;cursor:pointer}.menu{display:none;background:none;color:#fff;border:1px solid #ffffff80;padding:8px}
+.hero{min-height:680px;height:88vh;max-height:850px;display:flex;align-items:center;color:white;position:relative;background:linear-gradient(90deg,#101b18d9 0%,#101b1870 48%,#101b1820 100%),url('nexora-hospitality-demo-assets/hero.jpg') center/cover}
+.hero-content{padding-top:80px;max-width:680px}.eyebrow{color:#e4c69a;font-size:11px;letter-spacing:3px;text-transform:uppercase}.hero h1{font:clamp(48px,7vw,86px)/1.02 Georgia,serif;font-weight:400;margin:20px 0}.hero p{font-size:17px;color:#f1eee8;max-width:490px;margin-bottom:30px}
+.booking-strip{background:var(--white);box-shadow:0 12px 40px #17251f12;position:relative;margin-top:-44px;z-index:2;padding:22px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:16px;align-items:end}.field label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:7px}.field input,.field select{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:9px 0;font:14px Arial;color:var(--ink);outline:none}
+section{padding:92px 0}.intro{text-align:center;max-width:700px;margin:0 auto 42px}.intro h2,.about-copy h2,.cta h2{font:clamp(34px,4vw,49px)/1.12 Georgia,serif;font-weight:400;margin:12px 0}.intro p,.about-copy p{color:var(--muted)}.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.room{background:white}.room img{width:100%;height:235px;object-fit:cover;display:block}.room-info{padding:22px}.room-info h3{font:25px Georgia,serif;font-weight:400;margin:0 0 8px}.room-info p{font-size:13px;color:var(--muted);margin:0 0 16px}.room-info a{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#87643b;border-bottom:1px solid #c7a779;padding-bottom:4px}
+.about{background:#eae6dc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-img{width:100%;height:480px;object-fit:cover}.about-copy .eyebrow{color:#987444}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.feature{border-top:1px solid #cfc8ba;padding-top:13px;font:17px Georgia,serif}.gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}.gallery img{width:100%;height:100%;object-fit:cover}.gallery img:first-child{grid-row:span 2}
+.cta{background:var(--green);color:white;text-align:center;padding:82px 20px}.cta p{color:#d1d9d2;margin:0 auto 25px;max-width:550px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact-details p{color:var(--muted)}.contact-form{background:white;padding:28px}.contact-form input,.contact-form textarea{width:100%;padding:13px;margin:0 0 13px;border:1px solid var(--line);font:14px Arial}.contact-form textarea{min-height:110px;resize:vertical}.notice{font-size:11px;color:var(--muted);margin-top:12px}
+footer{background:#14221c;color:#d8ded9;padding:30px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.demo{background:#f0e5d4;color:#654c2e;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:.3px}
+@media(max-width:760px){.links{display:none;position:absolute;top:72px;left:4%;right:4%;padding:18px;background:#17251f;flex-direction:column;gap:16px}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:610px;height:78vh}.booking-strip{grid-template-columns:1fr 1fr;margin-top:-25px}.booking-strip .btn{grid-column:span 2}.rooms{grid-template-columns:1fr}.room img{height:250px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.about-img{height:330px}.features{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery img:first-child{grid-row:auto;grid-column:span 2}}
+</style>
+</head>
+<body>
+<div class="demo">DEMONSTRATION WEBSITE BY NEXORA TECHNOLOGIES · FICTIONAL HOTEL BRAND</div>
+<header><div class="wrap nav">
+  <a class="brand" href="#">ASTER HOUSE<small>BOUTIQUE HOTEL</small></a>
+  <nav class="links" id="links"><a href="#rooms">STAY</a><a href="#experience">EXPERIENCE</a><a href="#gallery">GALLERY</a><a href="#contact">CONTACT</a></nav>
+  <a class="nav-cta" href="#booking">ENQUIRE NOW</a><button class="menu" onclick="document.getElementById('links').classList.toggle('open')">MENU</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-content">
+  <div class="eyebrow">A quieter kind of luxury</div>
+  <h1>Find your<br>own kind of<br>beautiful.</h1>
+  <p>Thoughtful spaces, warm hospitality and room to slow down. Welcome to Aster House.</p>
+  <a class="btn" href="#rooms">DISCOVER YOUR STAY</a>
+</div></section>
+<div class="wrap" id="booking"><form class="booking-strip" onsubmit="sendBooking(event)">
+  <div class="field"><label for="arrival">Arrival</label><input id="arrival" type="date" required></div>
+  <div class="field"><label for="departure">Departure</label><input id="departure" type="date" required></div>
+  <div class="field"><label for="guests">Guests</label><select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></div>
+  <button class="btn" type="submit">CHECK AVAILABILITY</button>
+</form></div>
+<section id="rooms"><div class="wrap">
+  <div class="intro"><div class="eyebrow">Stay a little longer</div><h2>Rooms made for unwinding.</h2><p>Every room pairs considered details with the comfort of feeling completely at home. Choose the space that suits your stay.</p></div>
+  <div class="rooms">
+    <article class="room"><img src="nexora-hospitality-demo-assets/room-classic.jpg" alt="Elegant hotel guest room"><div class="room-info"><h3>The Classic Room</h3><p>A calm, welcoming retreat with considered comforts and soft natural textures.</p><a href="#contact">ENQUIRE ABOUT THIS ROOM</a></div></article>
+    <article class="room"><img src="nexora-hospitality-demo-assets/room-garden.jpg" alt="Bright premium hotel suite"><div class="room-info"><h3>The Garden Suite</h3><p>Extra space to settle in, with a relaxed lounge area and a peaceful outlook.</p><a href="#contact">ENQUIRE ABOUT THIS ROOM</a></div></article>
+    <article class="room"><img src="nexora-hospitality-demo-assets/room-signature.jpg" alt="Refined hotel interior"><div class="room-info"><h3>The Signature Suite</h3><p>A generous suite designed for slow mornings and memorable evenings.</p><a href="#contact">ENQUIRE ABOUT THIS ROOM</a></div></article>
+  </div>
+</div></section>
+<section class="about" id="experience"><div class="wrap about-grid">
+  <img class="about-img" src="nexora-hospitality-demo-assets/about-lounge.jpg" alt="Warm, refined boutique hotel lounge">
+  <div class="about-copy"><div class="eyebrow">The Aster House feeling</div><h2>Hospitality, with heart.</h2><p>At Aster House, the best moments are often the simplest: a thoughtful welcome, a comfortable room and the freedom to make the day your own.</p><p>Our fictional hotel concept brings together personal service and understated design to create a stay worth remembering.</p>
+  <div class="features"><div class="feature">Warm, personal service</div><div class="feature">Thoughtful spaces</div><div class="feature">A relaxed atmosphere</div></div>
+  </div>
+</div></section>
+<section id="gallery"><div class="wrap"><div class="intro"><div class="eyebrow">A glimpse inside</div><h2>Spaces to settle into.</h2><p>Explore the atmosphere of Aster House.</p></div>
+<div class="gallery">
+<img src="nexora-hospitality-demo-assets/hero.jpg" alt="Hotel pool and resort setting">
+<img src="nexora-hospitality-demo-assets/gallery-bedroom.jpg" alt="Boutique hotel room">
+<img src="nexora-hospitality-demo-assets/gallery-lounge.jpg" alt="Contemporary interior">
+<img src="nexora-hospitality-demo-assets/hero.jpg" alt="Hotel exterior">
+<img src="nexora-hospitality-demo-assets/gallery-lounge.jpg" alt="Restaurant dining setting">
+</div></div></section>
+<section class="cta"><div class="eyebrow">Your next escape starts here</div><h2>Make room for a better stay.</h2><p>Tell us when you would like to visit and our team will help you plan your stay.</p><a class="btn" href="#contact">SEND AN ENQUIRY</a></section>
+<section id="contact"><div class="wrap contact-grid">
+  <div class="contact-details"><div class="eyebrow">Get in touch</div><h2 style="font:42px Georgia,serif;font-weight:400">We'd love to hear from you.</h2><p>Have a question about a stay, a room or a special request? Send us an enquiry.</p><p><strong>Email</strong><br>Replace with the hotel's email address</p><p><strong>Telephone</strong><br>Replace with the hotel's telephone number</p><p><strong>Location</strong><br>Add the hotel's real address here</p></div>
+  <form class="contact-form" onsubmit="sendContact(event)"><h3 style="font:25px Georgia,serif;font-weight:400;margin-top:0">Send an enquiry</h3><input id="name" placeholder="Your name" required><input id="email" type="email" placeholder="Email address" required><input id="subject" placeholder="What is your enquiry about?" required><textarea id="message" placeholder="Tell us a little more..." required></textarea><button class="btn" type="submit">PREPARE ENQUIRY</button><p class="notice">Demo form: opens an email draft addressed to Nexora for testing. Replace with the hotel's approved email before launch.</p></form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ASTER HOUSE HOTEL · CONCEPT WEBSITE</span><span>Designed as a hospitality demo by NEXORA TECHNOLOGIES</span></div></footer>
+<script>
+function sendBooking(e){e.preventDefault();const a=document.getElementById('arrival').value,d=document.getElementById('departure').value,g=document.getElementById('guests').value;if(d<=a){alert('Please choose a departure date after your arrival date.');return;}location.href='mailto:nexoracrm.gh@gmail.com?subject='+encodeURIComponent('Aster House demo booking enquiry')+'&body='+encodeURIComponent('This is a demo enquiry.\\nArrival: '+a+'\\nDeparture: '+d+'\\nGuests: '+g+'\\nPlease replace the demo recipient before presenting this site to a hotel.');}
+function sendContact(e){e.preventDefault();const body='DEMO WEBSITE ENQUIRY\\nName: '+name.value+'\\nEmail: '+email.value+'\\nSubject: '+subject.value+'\\nMessage: '+message.value+'\\n\\nThis is a demonstration form. Replace the recipient with the hotel email before launch.';location.href='mailto:nexoracrm.gh@gmail.com?subject='+encodeURIComponent('Aster House website enquiry')+'&body='+encodeURIComponent(body);}
+</script>
+</body>
+</html>
